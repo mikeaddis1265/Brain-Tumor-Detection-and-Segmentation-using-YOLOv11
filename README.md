@@ -192,7 +192,6 @@ This project is for educational and research purposes.
 
 - Dataset providers: Figshare Brain Tumor Dataset
 - Ultralytics team for YOLOv11 framework
-- AASTU Final Year Project
 
 ## Contact
 
